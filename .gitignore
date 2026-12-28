@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+build/
+.DS_Store
+captures/
+
+# 含學號等個資，不上傳
+期末繳交/

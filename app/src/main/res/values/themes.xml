@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_red">#B23828</color>
+    <color name="paper">#F9F7F3</color>
+
+    <style name="Theme.Voice2Melody" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorPrimary">@color/brand_red</item>
+    </style>
+</resources>

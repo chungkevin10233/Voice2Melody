@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分享時只允許讀取 filesDir/songs 底下的歌 -->
+<paths>
+    <files-path name="songs" path="songs/" />
+</paths>
